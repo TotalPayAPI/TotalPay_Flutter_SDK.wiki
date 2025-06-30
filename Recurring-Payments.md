@@ -49,8 +49,8 @@ final recurringResponse = await PaymentService().makeRecurringPayment(
   recurringInitTransId: 'INIT_TRANS_ID_FROM_FIRST_PAYMENT',
   order: Order(
     number: 'ORDER456',
-    amount: '50.00',
-    currency: 'USD',
+    amount: '100.00',
+    currency: 'AED',
     description: 'Monthly Subscription',
   ),
   customer: Customer(
