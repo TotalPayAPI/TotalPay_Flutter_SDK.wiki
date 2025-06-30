@@ -44,7 +44,6 @@ void main() {
   TotalPaySdk().init(
     key: 'YOUR_MERCHANT_KEY',
     password: 'YOUR_MERCHANT_PASSWORD',
-    enableDebug: false, // Set to true only for development logs
   );
 
   runApp(MyApp());
