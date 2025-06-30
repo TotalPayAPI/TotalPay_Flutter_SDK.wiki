@@ -55,14 +55,14 @@ void main() {
 
 ## 4. Permissions
 
-✅ Android
+-Android
 No additional permissions are required. However, make sure internet access is enabled in your AndroidManifest.xml:
 
 ```xml
 
 <uses-permission android:name="android.permission.INTERNET"/>
 
-✅ iOS
+-iOS
 Ensure the app has the correct platform version in your ios/Podfile:
 
 ```ruby
