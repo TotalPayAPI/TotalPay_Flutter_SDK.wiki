@@ -32,9 +32,7 @@ flutter pub get
 
 ---
 
-***
-
-### 3. Initialization
+## 3. Initialization
 
 Before calling any payment functions, initialize the SDK with your merchant credentials:
 
@@ -51,7 +49,7 @@ void main() {
   runApp(MyApp());
 }
 
-⚠️ Do not enable debug mode in production builds. It prints sensitive payload data.
+ Do not enable debug mode in production builds. It prints sensitive payload data.
 
 ---
 
