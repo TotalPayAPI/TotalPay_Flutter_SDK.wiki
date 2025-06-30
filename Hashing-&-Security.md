@@ -33,9 +33,6 @@ The raw string format is:
 
 ORDER_NUMBER + ORDER_AMOUNT + CURRENCY + DESCRIPTION + MERCHANT_PASSWORD
 
-pgsql
-
-
 Example (in Dart):
 
 ```dart
