@@ -28,32 +28,6 @@ dependencies:
 
 Then run:
 
-```flutter pub get
+flutter pub get
 
 ---
-
-## 3. Initialization
-
-Before calling any payment functions, initialize the SDK with your merchant credentials:
-
-
-```dart
-import 'package:totalpay_checkout_sdk/totalpay_checkout_sdk.dart';
-
-void main() {
-  TotalPaySdk().init(
-    key: 'YOUR_MERCHANT_KEY',
-    password: 'YOUR_MERCHANT_PASSWORD',
-    enableDebug: false, // Set to true only for development logs
-  );
-
-  runApp(MyApp());
-}
-
-Do not enable debug mode in production builds. It prints sensitive payload data.
-
----
-
-
-
-
