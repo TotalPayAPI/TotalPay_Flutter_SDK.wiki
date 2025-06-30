@@ -26,8 +26,6 @@ dependencies:
       url: https://github.com/TotalPayAPI/TotalPay_Flutter_SDK.git
       path: totalpay_checkout_sdk
 
-`Then run:`
-
+Then run:
 flutter pub get
 
----
