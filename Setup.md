@@ -28,7 +28,7 @@ dependencies:
 
 Then run:
 
-flutter pub get
+```flutter pub get
 
 ---
 
@@ -36,7 +36,6 @@ flutter pub get
 
 Before calling any payment functions, initialize the SDK with your merchant credentials:
 
---dart
 
 ```dart
 import 'package:totalpay_checkout_sdk/totalpay_checkout_sdk.dart';
