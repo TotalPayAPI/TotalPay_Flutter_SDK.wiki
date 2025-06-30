@@ -36,6 +36,43 @@ flutter pub get
 
 Before calling any payment functions, initialize the SDK with your merchant credentials:
 
+import 'package:totalpay_checkout_sdk/totalpay_checkout_sdk.dart';
+
+void main() {
+  TotalPaySdk().init(
+    key: 'YOUR_MERCHANT_KEY',
+    password: 'YOUR_MERCHANT_PASSWORD',
+    enableDebug: false, // Set to true only for development logs
+  );
+
+  runApp(MyApp());
+}
+
+ Do not enable debug mode in production builds. It prints sensitive payload data.
+
+---
+
+## 2. Installation
+
+Add the SDK to your `pubspec.yaml` file:
+
+```yaml
+dependencies:
+  totalpay_checkout_sdk:
+    git:
+      url: https://github.com/TotalPayAPI/TotalPay_Flutter_SDK.git
+      path: totalpay_checkout_sdk
+
+Then run:
+
+flutter pub get
+
+---
+
+## 3. Initialization
+
+Before calling any payment functions, initialize the SDK with your merchant credentials:
+
 
 import 'package:totalpay_checkout_sdk/totalpay_checkout_sdk.dart';
 
