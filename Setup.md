@@ -61,13 +61,13 @@ No additional permissions are required. However, make sure internet access is en
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET"/>
-
+```
 - iOS
 Ensure the app has the correct platform version in your ios/Podfile:
 
 ```ruby
 platform :ios, '12.0'
-
+```
 ---
 
 ## 5. Dependencies Used Internally
