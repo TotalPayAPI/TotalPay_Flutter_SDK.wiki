@@ -17,7 +17,7 @@ Used to initiate a new payment session.
 | `methods`         | `List<String>` | Yes | Payment methods to use, e.g. `['card']` |
 | `successUrl`      | `String`    | Yes      | Called when payment is successful |
 | `cancelUrl`       | `String`    | Yes      | Called when payment is cancelled |
-| `urlTarget`       | `String`    | Yes      | Usually `'_parent'` |
+| `urlTarget`       | `String`    | Yes      | Usually `'_parent or _self'` |
 | `hash`            | `String`    | Yes      | Auto-generated for security |
 | `order`           | `Order`     | Yes      | Order details |
 | `customer`        | `Customer`  | Yes      | Customer details |
@@ -33,8 +33,8 @@ Used to initiate a new payment session.
 ```dart
 Order(
   number: 'ORDER123',
-  amount: '10.00',
-  currency: 'USD',
+  amount: '100.00',
+  currency: 'AED',
   description: 'Some description',
 )
 ```
@@ -70,11 +70,11 @@ email | String | Yes
 ```dart
 
 BillingAddress(
-  country: 'US',
-  city: 'New York',
-  state: 'NY',
-  address: '123 Main Street',
-  phone: '1234567890',
+    country: 'AE',
+    city: 'Dubai',
+    state: 'Dubai',
+    address: 'Business Bay',
+    phone: '0500000000',
 )
 
 ```
