@@ -4,7 +4,7 @@ The TotalPay Flutter SDK provides structured data models for building payment re
 
 ---
 
-## PaymentRequest
+## 1. PaymentRequest
 
 Used to initiate a new payment session.
 
@@ -13,11 +13,11 @@ Used to initiate a new payment session.
 | Field             | Type        | Required | Description |
 |------------------|-------------|----------|-------------|
 | `merchantKey`     | `String`    | Yes      | Set internally via `TotalPaySdk.init()` |
-| `operation`       | `String`    | Yes      | Typically `'PURCHASE'` |
+| `operation`       | `String`    | Yes      | Typically `'purchase'` |
 | `methods`         | `List<String>` | Yes | Payment methods to use, e.g. `['card']` |
 | `successUrl`      | `String`    | Yes      | Called when payment is successful |
 | `cancelUrl`       | `String`    | Yes      | Called when payment is cancelled |
-| `urlTarget`       | `String`    | Yes      | Usually `'SELF'` |
+| `urlTarget`       | `String`    | Yes      | Usually `'_parent'` |
 | `hash`            | `String`    | Yes      | Auto-generated for security |
 | `order`           | `Order`     | Yes      | Order details |
 | `customer`        | `Customer`  | Yes      | Customer details |
@@ -28,7 +28,7 @@ Used to initiate a new payment session.
 
 ---
 
-## Order
+## 2. Order
 
 ```dart
 Order(
@@ -48,7 +48,7 @@ description | String | Yes
 
 ---
 
-## Customer
+## 3. Customer
 
 ```dart
 
@@ -65,7 +65,7 @@ email | String | Yes
 
 ---
 
-## BillingAddress
+## 4. BillingAddress
 
 ```dart
 
@@ -88,7 +88,7 @@ phone | String | Yes
 
 ---
 
-## PaymentResponse
+## 5. PaymentResponse
 
 Returned by both initiatePayment() and makeRecurringPayment().
 
@@ -105,6 +105,6 @@ token, cardBrand | String? | (Optional) Tokenization info
 cookies | String? | Used for WebView session
 
 These models make the SDK safe and extensible for any Flutter app using TotalPay.
-Continue to [Hashing & Security](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Models) to understand how transactions are protected.
+Continue to [Hashing & Security](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Hashing-&-Security) to understand how transactions are protected.
 
 
