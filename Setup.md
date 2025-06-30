@@ -27,6 +27,8 @@ dependencies:
       path: totalpay_checkout_sdk
 
 Then run:
+
+```bash
 flutter pub get
 
 ---
