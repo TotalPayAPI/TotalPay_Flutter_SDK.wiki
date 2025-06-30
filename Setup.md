@@ -47,5 +47,6 @@ void main() {
 
   runApp(MyApp());
 }
+
 Important: Do not enable debug mode in production builds. It prints sensitive payload data.
 
