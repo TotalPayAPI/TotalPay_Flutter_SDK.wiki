@@ -79,4 +79,4 @@ crypto | Hash generation
 webview_flutter | Checkout flow (embedded)
 flutter_inappwebview | Cookie injection (optional)
 
-After setup, proceed to the [Usage](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Setup/Usage) section to learn how to trigger one-time payments.
+After setup, proceed to the [Usage](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Usage) section to learn how to trigger one-time payments.
