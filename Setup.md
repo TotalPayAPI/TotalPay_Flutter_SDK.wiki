@@ -25,12 +25,12 @@ dependencies:
     git:
       url: https://github.com/TotalPayAPI/TotalPay_Flutter_SDK.git
       path: totalpay_checkout_sdk
-
+```
 Then run:
 
 ```bash
 flutter pub get
-
+```
 ---
 
 ## 3. Initialization
