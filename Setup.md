@@ -49,6 +49,35 @@ void main() {
 
   runApp(MyApp());
 }
-
+```
 Important: Do not enable debug mode in production builds. It prints sensitive payload data.
 
+---
+
+## 4. Permissions
+
+- Android
+No additional permissions are required. However, make sure internet access is enabled in your AndroidManifest.xml:
+
+```xml
+<uses-permission android:name="android.permission.INTERNET"/>
+```
+- iOS
+Ensure the app has the correct platform version in your ios/Podfile:
+
+```ruby
+platform :ios, '12.0'
+```
+
+---
+
+## 5. Dependencies Used Internally
+
+Package | Purpose
+-- | --
+http | REST API communication
+crypto | Hash generation
+webview_flutter | Checkout flow (embedded)
+flutter_inappwebview | Cookie injection (optional)
+
+After setup, proceed to the [Usage](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Setup/Usage) section to learn how to trigger one-time payments.
