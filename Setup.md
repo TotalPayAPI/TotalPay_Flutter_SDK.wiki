@@ -11,8 +11,7 @@ Before starting, make sure you have the following:
 - Flutter SDK: **3.10.0 or above**
 - Dart SDK: **3.0.0 or above**
 - Internet access (required for API communication)
-- Android: `minSdkVersion 21+`
-- iOS: version `12.0+` or higher
+- Android (minSdkVersion 21+) and iOS (version 12.0+)
 
 ---
 
@@ -26,6 +25,7 @@ dependencies:
     git:
       url: https://github.com/TotalPayAPI/TotalPay_Flutter_SDK.git
       path: totalpay_checkout_sdk
+
 Then run:
 
 flutter pub get
@@ -38,6 +38,7 @@ Before calling any payment functions, initialize the SDK with your merchant cred
 
 --dart
 
+```dart
 import 'package:totalpay_checkout_sdk/totalpay_checkout_sdk.dart';
 
 void main() {
@@ -49,34 +50,11 @@ void main() {
 
   runApp(MyApp());
 }
-Important: Do not enable debug mode in production builds. It prints sensitive payload data.
+
+Do not enable debug mode in production builds. It prints sensitive payload data.
 
 ---
 
-## 4. Permissions
 
-Android
-No additional permissions are required. However, ensure internet access is enabled in your AndroidManifest.xml:
 
-xml
 
-<uses-permission android:name="android.permission.INTERNET"/>
-
-iOS
-Make sure your platform version is set correctly in ios/Podfile:
-
-ruby
-
-platform :ios, '12.0'
-
----
-
-## 5. Dependencies Used Internally
-
-Package	Purpose
-http	REST API communication
-crypto	Hash generation
-webview_flutter	Checkout flow (embedded)
-flutter_inappwebview	Cookie injection (optional)
-
-After setup, proceed to the Usage section to learn how to trigger one-time payments.
