@@ -49,7 +49,7 @@ void main() {
 
   runApp(MyApp());
 }
-```
+
 Important: Do not enable debug mode in production builds. It prints sensitive payload data.
 
 ---
@@ -68,7 +68,6 @@ Ensure the app has the correct platform version in your ios/Podfile:
 ```ruby
 platform :ios, '12.0'
 ```
-
 ---
 
 ## 5. Dependencies Used Internally
