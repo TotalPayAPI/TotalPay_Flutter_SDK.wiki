@@ -32,7 +32,9 @@ flutter pub get
 
 ---
 
-## 3. Initialization
+***
+
+### 3. Initialization
 
 Before calling any payment functions, initialize the SDK with your merchant credentials:
 
