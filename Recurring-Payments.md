@@ -76,4 +76,4 @@ You can now display success/failure to the user or log it in your backend.
 - Tokens should be securely stored in your backend or encrypted locally.
 - You must comply with TotalPay’s recurring transaction rules (consult support if needed).
 
-Proceed to [Hashing & Security](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Hashing-&-Security) to understand how hashes protect every transaction.
+Proceed to [Models](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Models) to understand how hashes protect every transaction.
