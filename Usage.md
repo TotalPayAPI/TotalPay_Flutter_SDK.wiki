@@ -90,4 +90,4 @@ The WebView will automatically detect success and cancel URLs and return the res
 
 Once a one-time payment is complete, and if recurringInit: true was included, you can store the returned recurring_token and recurring_init_trans_id for future recurring charges.
 
-Next, continue to the Recurring Payments(https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Recurring-Payments) section.
+Next, continue to the [Recurring Payments](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK/wiki/Recurring-Payments) section.
