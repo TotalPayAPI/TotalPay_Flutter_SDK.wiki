@@ -10,7 +10,7 @@ Use the `PaymentRequest` model to define all required fields for a one-time paym
 
 ```dart
 final paymentRequest = PaymentRequest(
-  merchantKey: '', 
+  merchantKey: TotalPaySdk().merchantKey, 
   operation: 'purchase',
   methods: ['card'],
   successUrl: 'https://yourdomain.com/success',
@@ -20,19 +20,19 @@ final paymentRequest = PaymentRequest(
   order: Order(
     number: 'ORDER123',
     amount: '100.00',
-    currency: 'USD',
-    description: 'Order for test product',
+    currency: 'AED',
+    description: 'Test Payment',
   ),
   customer: Customer(
     name: 'John Doe',
     email: 'john@example.com',
   ),
   billingAddress: BillingAddress(
-    country: 'US',
-    city: 'New York',
-    state: 'NY',
-    address: '123 Main St',
-    phone: '1234567890',
+    country: 'AE',
+    city: 'Dubai',
+    state: 'Dubai',
+    address: 'Business Bay',
+    phone: '0500000000',
   ),
 );
 ```
