@@ -11,7 +11,7 @@ The Wiki consists of sections:
 - [Models](Models)
 - [Hashing & Security](Hashing-&-Security)
 
-Please, read the [TotalPay Flutter SDK Homepage](https://github.com/TotalPayAPI/TotalPay_Flutter_SDK), before reading the Wiki.
+Please, read the [TotalPay Flutter SDK Homepage] (https://github.com/TotalPayAPI/TotalPay_Flutter_SDK), before reading the Wiki.
 
 ---
 
